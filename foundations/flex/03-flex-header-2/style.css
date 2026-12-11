@@ -11,12 +11,16 @@ body {
 .header {
   background: white;
   border-bottom: 1px solid #ddd;
-  box-shadow: 0 0 8px rgba(0,0,0,.1);
+  box-shadow: 0 0 8px rgba(0, 0, 0, .1);
+  display: flex;
+  padding: 8px;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .profile-image {
   background: rebeccapurple;
-  box-shadow: inset 2px 2px 4px rgba(0,0,0,.5);
+  box-shadow: inset 2px 2px 4px rgba(0, 0, 0, .5);
   border-radius: 50%;
   width: 48px;
   height: 48px;
@@ -45,4 +49,19 @@ a {
 
 ul {
   list-style-type: none;
+  display: flex;
+  gap: 16px;
+  padding-left: 0px; /* Browsers typically apply 40px of left padding to <ul>elements by default because the browser's default styling is designed to indent the list items so their bullet markers have room.*/
+}
+
+.lhs {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.rhs {
+  display: flex;
+  gap: 16px;
+  align-items: center;
 }
